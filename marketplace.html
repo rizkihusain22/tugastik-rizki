@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marketplace Offline • KK Sports</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+
+    body{
+        background:#0b0b0b;
+        color:#fff;
+        overflow-x:hidden;
+    }
+
+    /* BACKGROUND PARTIKEL */
+    #particles-js{
+        position:fixed;
+        width:100%;
+        height:100%;
+        z-index:-1;
+        top:0;
+        left:0;
+    }
+
+    /* NAVBAR */
+    nav{
+        width:100%;
+        padding:18px 0;
+        display:flex;
+        justify-content:center;
+        background:rgba(255,255,255,0.05);
+        backdrop-filter:blur(12px);
+        position:sticky;
+        top:0;
+        z-index:20;
+        border-bottom:1px solid rgba(255,255,255,0.1);
+        animation:fadeDown .7s ease;
+    }
+
+    nav ul{
+        display:flex;
+        list-style:none;
+        gap:45px;
+    }
+
+    nav ul li a{
+        text-decoration:none;
+        color:white;
+        font-weight:500;
+        font-size:17px;
+        position:relative;
+        padding-bottom:4px;
+        transition:.3s;
+    }
+
+    nav ul li a::after{
+        content:"";
+        position:absolute;
+        left:0;
+        bottom:0;
+        width:0;
+        height:2px;
+        background:#ff7f00;
+        transition:.3s;
+        border-radius:5px;
+    }
+
+    nav ul li a:hover::after{
+        width:100%;
+    }
+
+    nav ul li a:hover{
+        color:#ff7f00;
+    }
+
+    @keyframes fadeDown{
+        from{opacity:0;transform:translateY(-20px);}
+        to{opacity:1;transform:translateY(0);}
+    }
+
+    /* CONTENT */
+    .container{
+        width:90%;
+        max-width:1100px;
+        margin:80px auto;
+        text-align:center;
+        animation:fade .8s ease;
+    }
+
+    @keyframes fade{
+        from{opacity:0;transform:translateY(20px);}
+        to{opacity:1;transform:translateY(0);}
+    }
+
+    h1{
+        font-size:48px;
+        font-weight:600;
+        margin-bottom:10px;
+        color:#ff7f00;
+    }
+
+    p{
+        font-size:18px;
+        opacity:.8;
+        margin-bottom:40px;
+    }
+
+    /* GRID LOKASI OFFLINE */
+    .grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+        gap:25px;
+    }
+
+    .card{
+        background:rgba(255,255,255,0.06);
+        padding:20px;
+        border-radius:15px;
+        border:1px solid rgba(255,255,255,0.12);
+        backdrop-filter:blur(10px);
+        transition:.3s;
+        text-align:left;
+    }
+
+    .card:hover{
+        transform:translateY(-7px) scale(1.03);
+        box-shadow:0 0 25px rgba(255,125,0,.35);
+    }
+
+    .card h3{
+        font-size:24px;
+        margin-bottom:8px;
+        color:#ffb86b;
+    }
+
+    .card p{
+        margin:6px 0;
+        opacity:.9;
+    }
+
+    .tag{
+        display:inline-block;
+        margin-top:8px;
+        padding:6px 12px;
+        background:#ff7f00;
+        border-radius:8px;
+        font-size:14px;
+    }
+
+    /* FOOTER */
+    footer{
+        margin-top:60px;
+        padding:20px;
+        text-align:center;
+        background:rgba(255,255,255,0.05);
+        border-top:1px solid rgba(255,255,255,0.1);
+    }
+</style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="barang.html">Barang</a></li>
+        <li><a href="marketplace.html">Marketplace</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <h1>Marketplace Offline</h1>
+    <p>Daftar toko fisik resmi partner KK Sports dari berbagai wilayah.</p>
+
+    <div class="grid">
+
+        <!-- TOKO 1 -->
+        <div class="card">
+            <h3>KK Sports (Store Utama)</h3>
+            <p><b>Alamat :</b> Jl. Melati Raya No.12, Jakarta Selatan</p>
+            <p><b>Jam buka :</b> 08.00 – 21.00</p>
+            <p><b>Kontak :</b> 0812-3456-7890</p>
+            <span class="tag">Peralatan Lengkap</span>
+        </div>
+
+        <!-- TOKO 2 -->
+        <div class="card">
+            <h3>SportZone Bandung</h3>
+            <p><b>Alamat :</b> Jl. Sukajadi No. 44, Bandung</p>
+            <p><b>Jam buka :</b> 09.00 – 20.30</p>
+            <p><b>Kontak :</b> 0813-7788-2299</p>
+            <span class="tag">Ball & Racket</span>
+        </div>
+
+        <!-- TOKO 3 -->
+        <div class="card">
+            <h3>Champion Arena Surabaya</h3>
+            <p><b>Alamat :</b> Jl. Diponegoro No. 88, Surabaya</p>
+            <p><b>Jam buka :</b> 08.30 – 22.00</p>
+            <p><b>Kontak :</b> 0821-6611-3000</p>
+            <span class="tag">Olahraga Indoor</span>
+        </div>
+
+        <!-- TOKO 4 -->
+        <div class="card">
+            <h3>Bali Sport Center</h3>
+            <p><b>Alamat :</b> Jl. Teuku Umar Barat No. 11, Denpasar</p>
+            <p><b>Jam buka :</b> 10.00 – 21.00</p>
+            <p><b>Kontak :</b> 0852-8888-1122</p>
+            <span class="tag">Outdoor & Beach Sport</span>
+        </div>
+
+        <!-- TOKO 5 -->
+        <div class="card">
+            <h3>Jogja Pro Sport</h3>
+            <p><b>Alamat :</b> Jl. Kaliurang KM 5, Yogyakarta</p>
+            <p><b>Jam buka :</b> 08.00 – 20.00</p>
+            <p><b>Kontak :</b> 0878-5522-9901</p>
+            <span class="tag">Sepatu & Apparel</span>
+        </div>
+
+        <!-- TOKO 6 -->
+        <div class="card">
+            <h3>Medan Active Store</h3>
+            <p><b>Alamat :</b> Jl. Gatot Subroto No.101, Medan</p>
+            <p><b>Jam buka :</b> 09.00 – 22.00</p>
+            <p><b>Kontak :</b> 0812-3311-4590</p>
+            <span class="tag">Fitness & Gym</span>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2025 • KK Sports — RIZKI M HUSAIN • SAINTEK 12A GEMINI
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+particlesJS("particles-js",{
+    "particles":{
+        "number":{"value":75},
+        "size":{"value":3},
+        "move":{"speed":1.2},
+        "line_linked":{"enable":true},
+        "shape":{"type":"circle"}
+    }
+});
+</script>
+
+</body>
+</html>

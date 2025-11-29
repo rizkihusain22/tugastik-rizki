@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda • KK Sports</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+
+    body{
+        background:#0b0b0b;
+        color:#fff;
+        overflow-x:hidden;
+    }
+
+    /* BACKGROUND PARTIKEL */
+    #particles-js{
+        position:fixed;
+        width:100%;
+        height:100%;
+        z-index:-1;
+        top:0;
+        left:0;
+    }
+
+    /* NAVBAR */
+    nav{
+        width:100%;
+        padding:18px 0;
+        display:flex;
+        justify-content:center;
+        background:rgba(255,255,255,0.05);
+        backdrop-filter:blur(12px);
+        position:sticky;
+        top:0;
+        z-index:20;
+        border-bottom:1px solid rgba(255,255,255,0.1);
+        animation:fadeDown .7s ease;
+    }
+
+    nav ul{
+        display:flex;
+        list-style:none;
+        gap:45px;
+    }
+
+    nav ul li a{
+        text-decoration:none;
+        color:white;
+        font-weight:500;
+        font-size:17px;
+        position:relative;
+        padding-bottom:4px;
+        transition:.3s;
+    }
+
+    nav ul li a::after{
+        content:"";
+        position:absolute;
+        left:0;
+        bottom:0;
+        width:0;
+        height:2px;
+        background:#ff7f00;
+        transition:.3s;
+        border-radius:5px;
+    }
+
+    nav ul li a:hover::after{
+        width:100%;
+    }
+
+    nav ul li a:hover{
+        color:#ff7f00;
+    }
+
+    @keyframes fadeDown{
+        from{opacity:0;transform:translateY(-20px);}
+        to{opacity:1;transform:translateY(0);}
+    }
+
+    /* HERO SECTION */
+    .hero{
+        width:90%;
+        max-width:1100px;
+        margin:120px auto 70px auto;
+        text-align:center;
+        animation:fade .8s ease;
+    }
+
+    @keyframes fade{
+        from{opacity:0;transform:translateY(20px);}
+        to{opacity:1;transform:translateY(0);}
+    }
+
+    .hero h1{
+        font-size:52px;
+        color:#ff7f00;
+        font-weight:600;
+        margin-bottom:18px;
+    }
+
+    .hero p{
+        font-size:20px;
+        opacity:.85;
+        margin-bottom:35px;
+    }
+
+    .btn{
+        padding:12px 28px;
+        background:#ff7f00;
+        color:#fff;
+        text-decoration:none;
+        border-radius:10px;
+        font-size:17px;
+        font-weight:600;
+        transition:.3s;
+    }
+
+    .btn:hover{
+        background:#ff9933;
+        box-shadow:0 0 20px rgba(255,125,0,.4);
+    }
+
+    /* SEKSI FITUR */
+    .section{
+        width:90%;
+        max-width:1100px;
+        margin:60px auto;
+    }
+
+    .section h2{
+        font-size:32px;
+        margin-bottom:20px;
+        color:#ffb86b;
+        text-align:center;
+    }
+
+    .grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+        gap:25px;
+        margin-top:20px;
+    }
+
+    .card{
+        background:rgba(255,255,255,0.06);
+        padding:20px;
+        border-radius:15px;
+        border:1px solid rgba(255,255,255,0.12);
+        backdrop-filter:blur(10px);
+        transition:.3s;
+        text-align:center;
+    }
+
+    .card:hover{
+        transform:translateY(-7px) scale(1.03);
+        box-shadow:0 0 25px rgba(255,125,0,.35);
+    }
+
+    .card h3{
+        margin-bottom:10px;
+        font-size:22px;
+        color:#ff9933;
+    }
+
+    .card p{
+        opacity:.85;
+    }
+
+    /* FOOTER */
+    footer{
+        margin-top:80px;
+        padding:20px;
+        text-align:center;
+        background:rgba(255,255,255,0.05);
+        border-top:1px solid rgba(255,255,255,0.1);
+    }
+</style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="barang.html">Barang</a></li>
+        <li><a href="marketplace.html">Marketplace</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Selamat Datang di KK Sports</h1>
+    <p>Toko perlengkapan olahraga modern dengan koleksi lengkap dari berbagai kategori.</p>
+    <a href="barang.html" class="btn">Lihat Koleksi</a>
+</div>
+
+<!-- FITUR -->
+<div class="section">
+    <h2>Kenapa Memilih Kami?</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Koleksi Lengkap</h3>
+            <p>Mulai dari raket, bola, apparel, hingga perlengkapan gym.</p>
+        </div>
+
+        <div class="card">
+            <h3>Harga Bersaing</h3>
+            <p>Produk asli dengan harga terbaik di pasaran.</p>
+        </div>
+
+        <div class="card">
+            <h3>Marketplace Offline</h3>
+            <p>Temukan toko partner kami di berbagai kota Indonesia.</p>
+        </div>
+
+        <div class="card">
+            <h3>Customer Support</h3>
+            <p>Fast respon untuk kebutuhan tanya jawab & pemesanan.</p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2025 • KK Sports — RIZKI M HUSAIN • SAINTEK 12A GEMINI
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+particlesJS("particles-js",{
+    "particles":{
+        "number":{"value":75},
+        "size":{"value":3},
+        "move":{"speed":1.2},
+        "line_linked":{"enable":true},
+        "shape":{"type":"circle"}
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak • KK Sports</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+
+    body{
+        background:#0b0b0b;
+        color:#fff;
+        overflow-x:hidden;
+    }
+
+    #particles-js{
+        position:fixed;
+        width:100%;
+        height:100%;
+        z-index:-1;
+        top:0;
+        left:0;
+    }
+
+    /* NAVBAR */
+    nav{
+        width:100%;
+        padding:18px 0;
+        display:flex;
+        justify-content:center;
+        background:rgba(255,255,255,0.05);
+        backdrop-filter:blur(12px);
+        position:sticky;
+        top:0;
+        z-index:20;
+        border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+
+    nav ul{
+        display:flex;
+        list-style:none;
+        gap:45px;
+    }
+
+    nav ul li a{
+        text-decoration:none;
+        color:white;
+        font-weight:500;
+        font-size:17px;
+        position:relative;
+        padding-bottom:4px;
+        transition:.3s;
+    }
+
+    nav ul li a:hover{
+        color:#ff7f00;
+    }
+
+    nav ul li a::after{
+        content:"";
+        position:absolute;
+        left:0;
+        bottom:0;
+        width:0;
+        height:2px;
+        background:#ff7f00;
+        transition:.3s;
+        border-radius:5px;
+    }
+
+    nav ul li a:hover::after{
+        width:100%;
+    }
+
+    /* CONTAINER */
+    .container{
+        width:90%;
+        max-width:1100px;
+        margin:70px auto;
+        animation:fade .8s ease;
+    }
+
+    @keyframes fade{
+        from{opacity:0;transform:translateY(20px);}
+        to{opacity:1;transform:translateY(0);}
+    }
+
+    h1{
+        font-size:45px;
+        color:#ff7f00;
+        text-align:center;
+        margin-bottom:14px;
+    }
+
+    p{
+        text-align:center;
+        font-size:18px;
+        opacity:.8;
+        margin-bottom:40px;
+    }
+
+    /* GRID */
+    .grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+        gap:25px;
+        margin-top:20px;
+    }
+
+    .card{
+        background:rgba(255,255,255,0.06);
+        padding:25px;
+        border-radius:15px;
+        border:1px solid rgba(255,255,255,0.12);
+        backdrop-filter:blur(10px);
+        transition:.3s;
+        text-align:center;
+    }
+
+    .card:hover{
+        transform:translateY(-7px) scale(1.03);
+        box-shadow:0 0 25px rgba(255,125,0,.35);
+    }
+
+    .card img{
+        width:200px;
+        height:200px;
+        border-radius:50%;
+        object-fit:cover;
+        margin-bottom:15px;
+        border:3px solid #ff7f00;
+    }
+
+    .card h3{font-size:23px;margin-bottom:8px;color:#ffb86b;}
+    .card p{opacity:.9;}
+
+    /* VISI MISI */
+    .visi-misi{
+        margin-top:40px;
+        background:rgba(255,255,255,0.06);
+        padding:25px;
+        border-radius:15px;
+        border:1px solid rgba(255,255,255,0.12);
+        backdrop-filter:blur(10px);
+    }
+
+    .visi-misi h2{
+        text-align:center;
+        font-size:28px;
+        color:#ff9933;
+        margin-bottom:15px;
+    }
+
+    .visi-misi ul{
+        list-style:none;
+        padding:0;
+        margin-top:10px;
+    }
+
+    .visi-misi li{
+        margin-bottom:12px;
+        font-size:17px;
+        opacity:.85;
+        line-height:1.6;
+        padding-left:20px;
+        position:relative;
+    }
+
+    .visi-misi li::before{
+        content:"•";
+        position:absolute;
+        left:0;
+        color:#ff7f00;
+        font-size:22px;
+    }
+
+    /* FORM */
+    form{
+        background:rgba(255,255,255,0.06);
+        padding:25px;
+        border-radius:15px;
+        border:1px solid rgba(255,255,255,0.12);
+        backdrop-filter:blur(10px);
+        margin-top:45px;
+    }
+
+    form h2{
+        color:#ff9933;
+        margin-bottom:20px;
+        text-align:center;
+        font-size:28px;
+    }
+
+    input, textarea{
+        width:100%;
+        padding:12px;
+        font-size:16px;
+        border-radius:8px;
+        border:none;
+        margin-bottom:15px;
+        background:rgba(255,255,255,0.07);
+        color:white;
+    }
+
+    textarea{height:120px;resize:none;}
+
+    .btn{
+        background:#ff7f00;
+        border:none;
+        padding:12px 25px;
+        border-radius:10px;
+        font-size:17px;
+        color:white;
+        font-weight:600;
+        cursor:pointer;
+        transition:.3s;
+        width:100%;
+    }
+
+    .btn:hover{
+        background:#ff9933;
+        box-shadow:0 0 20px rgba(255,125,0,.4);
+    }
+
+    footer{
+        margin-top:70px;
+        padding:20px;
+        text-align:center;
+        background:rgba(255,255,255,0.05);
+        border-top:1px solid rgba(255,255,255,0.1);
+    }
+</style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="barang.html">Barang</a></li>
+        <li><a href="marketplace.html">Marketplace</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <h1>Kontak KK Sports</h1>
+    <p>Hubungi kami atau lihat informasi pemilik toko di bawah ini.</p>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="pp.jpg" alt="Foto Profil">
+            <h3>MUHAMMAD RIZKI M HUSAIN</h3>
+            <p><b>No HP:</b> 0812-3456-7890</p>
+            <p><b>Email:</b> KKsports@gmail.com</p>
+        </div>
+
+        <div class="card">
+            <h3>Alamat Toko Utama</h3>
+            <p>Jl. Melati Raya No. 12<br>Jakarta Selatan</p>
+            <br>
+            <h3>Jam Operasional</h3>
+            <p>08.00 — 21.00</p>
+        </div>
+
+    </div>
+
+    <!-- Visi Misi -->
+    <div class="visi-misi">
+        <h2>Visi & Misi KK Sports</h2>
+
+        <h3 style="color:#ffb86b; margin-bottom:10px;">Visi:</h3>
+        <ul>
+            <li>Menjadi toko perlengkapan olahraga terbaik di Indonesia dengan layanan modern dan profesional.</li>
+        </ul>
+
+        <h3 style="color:#ffb86b; margin:20px 0 10px;">Misi:</h3>
+        <ul>
+            <li>Menyediakan produk olahraga berkualitas tinggi dan 100% original.</li>
+            <li>Memberikan pelayanan cepat, ramah, dan responsif.</li>
+            <li>Menjadi partner utama olahraga untuk para pemula hingga atlet profesional.</li>
+            <li>Menghadirkan pengalaman belanja yang nyaman, baik online maupun offline.</li>
+        </ul>
+    </div>
+
+    <!-- FORM -->
+    <form>
+        <h2>Kirim Pesan</h2>
+        <input type="text" placeholder="Nama Anda" required>
+        <input type="email" placeholder="Email Anda" required>
+        <textarea placeholder="Tulis pesan Anda..." required></textarea>
+        <button class="btn" type="submit">Kirim</button>
+    </form>
+</div>
+
+<footer>
+    © 2025 • KK Sports — RIZKI M HUSAIN • SAINTEK 12A GEMINI
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+particlesJS("particles-js",{
+    "particles":{
+        "number":{"value":75},
+        "size":{"value":3},
+        "move":{"speed":1.2},
+        "line_linked":{"enable":true},
+        "shape":{"type":"circle"}
+    }
+});
+</script>
+
+</body>
+</html>

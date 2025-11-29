@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pesan • KK Sports</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        background: #0b0b0b;
+        color: #fff;
+        overflow-x: hidden;
+    }
+
+    /* ===== BACKGROUND PARTIKEL ===== */
+    #particles-js {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        top: 0;
+        left: 0;
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+        width: 100%;
+        padding: 18px 0;
+        display: flex;
+        justify-content: center;
+        background: rgba(255,255,255,0.05);
+        backdrop-filter: blur(12px);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        animation: fadeDown 0.7s ease;
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 45px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        font-size: 17px;
+        position: relative;
+        padding-bottom: 4px;
+        transition: 0.3s;
+    }
+
+    nav ul li a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 2px;
+        background: #ff7f00;
+        transition: 0.3s;
+        border-radius: 5px;
+    }
+
+    nav ul li a:hover::after {
+        width: 100%;
+    }
+
+    nav ul li a:hover {
+        color: #ff7f00;
+    }
+
+    @keyframes fadeDown {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== CONTENT ===== */
+    .container {
+        width: 90%;
+        max-width: 1100px;
+        margin: 80px auto;
+        text-align: center;
+        animation: fade 0.8s ease;
+    }
+
+    @keyframes fade {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+        font-size: 48px;
+        font-weight: 600;
+        margin-bottom: 10px;
+        color: #ff7f00;
+    }
+
+    p {
+        font-size: 18px;
+        opacity: .8;
+        margin-bottom: 40px;
+    }
+
+    /* ===== GRID PESAN ===== */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+    }
+
+    .item {
+        background: rgba(255,255,255,0.06);
+        padding: 20px;
+        border-radius: 15px;
+        border: 1px solid rgba(255,255,255,0.12);
+        transition: 0.35s;
+        backdrop-filter: blur(10px);
+    }
+
+    .item:hover {
+        transform: translateY(-7px) scale(1.03);
+        box-shadow: 0 0 25px rgba(255,125,0,0.35);
+    }
+
+    img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 12px;
+        margin-bottom: 15px;
+    }
+
+    .item h3 {
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    .item button {
+        margin-top: 12px;
+        padding: 10px 20px;
+        border: none;
+        background: #ff7f00;
+        color: white;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    .item button:hover {
+        background: #ffa64c;
+        transform: scale(1.07);
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+        margin-top: 60px;
+        padding: 20px;
+        text-align: center;
+        background: rgba(255,255,255,0.05);
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+</style>
+
+</head>
+<body>
+
+<!-- BACKGROUND PARTIKEL -->
+<div id="particles-js"></div>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="barang.html">Barang</a></li>
+        <li><a href="marketplace.html">Marketplace</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <h1>Pemesanan Peralatan Olahraga</h1>
+    <p>Pilih alat olahraga yang ingin Anda pesan.</p>
+
+    <div class="grid">
+
+        <div class="item">
+            <img src="futsal.jpg">
+            <h3>Bola Futsal</h3>
+            <p>Bola futsal kualitas premium.</p>
+            <button>Pesan Sekarang</button>
+        </div>
+
+        <div class="item">
+            <img src="voli.jpg">
+            <h3>Bola Voli</h3>
+            <p>Tersedia untuk turnamen & latihan.</p>
+            <button>Pesan Sekarang</button>
+        </div>
+
+        <div class="item">
+            <img src="basket.jpg">
+            <h3>Bola Basket</h3>
+            <p>Bahan premium indoor/outdoor.</p>
+            <button>Pesan Sekarang</button>
+        </div>
+
+        <div class="item">
+            <img src="bad.jpg">
+            <h3>Raket Badminton</h3>
+            <p>Ringan & kuat untuk pemain cepat.</p>
+            <button>Pesan Sekarang</button>
+        </div>
+
+        <div class="item">
+            <img src="padel.webp">
+            <h3>Raket Padel</h3>
+            <p>Kualitas profesional.</p>
+            <button>Pesan Sekarang</button>
+        </div>
+
+        <div class="item">
+            <img src="lain.jpg">
+            <h3>Peralatan Lain</h3>
+            <p>Pelindung, rompi, cone, dll.</p>
+            <button>Pesan Sekarang</button>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2025 • KK Sports — RIZKI M HUSAIN • SAINTEK 12A GEMINI
+</footer>
+
+<!-- LIBRARY PARTIKEL -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<script>
+particlesJS("particles-js", {
+    "particles": {
+        "number": { "value": 75 },
+        "size": { "value": 3 },
+        "move": { "speed": 1.2 },
+        "line_linked": { "enable": true },
+        "shape": { "type": "circle" }
+    }
+});
+</script>
+
+</body>
+</html>
